@@ -1,1 +1,1 @@
-select-visits-allowance-lambda.trycloudflare.com
+appointments-renaissance-plates-ment.trycloudflare.com
